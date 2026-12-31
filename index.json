@@ -2,7 +2,7 @@
   "lip": 1,
   "store": "lets-store",
   "description": "Community lets store: static uniques you can open in a browser pane and talk through with Claude.",
-  "updated": "2026-11-12",
+  "updated": "2026-12-31",
   "uniques": [
     {
       "name": "cocode",
@@ -58,6 +58,19 @@
       "verified": true,
       "tags": ["template", "example", "dial"],
       "author": "offensiveadhd"
+    },
+    {
+      "name": "test",
+      "title": "Let's Test — verify software by experimenting",
+      "description": "Say what to check in plain words: see what your tests verify, run them for real, change inputs and mocks in an isolated copy, probe scenarios nobody tested, and authorize a fix. Pass or fail comes only from your own test runner. Needs Node 20+ and git for the agent.",
+      "repo": "https://github.com/alon-hoffman/lets-unique-test.git",
+      "path": "",
+      "ref": "main",
+      "sha": "d26f8adde2a1d8e653226ea78ae4686486e0a916",
+      "manifestSha256": "6ac45e162ee7a487085cdd8d6bffdd20ee63dbd43e1afec99d5a0ed1261150a5",
+      "verified": false,
+      "tags": ["testing", "verification", "experiments", "developer-tools", "natural-language"],
+      "author": "alon-hoffman"
     },
     {
       "name": "tweak",
